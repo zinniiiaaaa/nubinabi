@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: nubinabi-backend
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: APP_URL
+        value: https://nubinabi.vercel.app
+      - key: TEAM_ACCESS_CODE
+        value: NB-121102
